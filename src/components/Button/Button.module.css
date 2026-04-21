@@ -1,0 +1,262 @@
+/* ──────────────────────────────────────────────────────────────
+ * OPENPATH DS — Button (M3-aligned)
+ * 모든 색상/크기는 Semantic Token만 참조 (하드코딩 금지).
+ * ────────────────────────────────────────────────────────────── */
+
+.op-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-02);
+  border: none;
+  border-radius: var(--shape-full);
+  font-family: var(--font-family);
+  font-weight: var(--typography-label-large-weight);
+  letter-spacing: var(--typography-label-large-letter-spacing);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  background: transparent;
+  color: inherit;
+  transition:
+    background-color var(--duration-short) var(--motion-standard),
+    color var(--duration-short) var(--motion-standard),
+    border-color var(--duration-short) var(--motion-standard),
+    box-shadow var(--duration-short) var(--motion-standard);
+}
+
+.op-btn:focus {
+  outline: none;
+}
+
+.op-btn:focus-visible {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+.op-btn__label {
+  display: inline-block;
+  line-height: 1;
+}
+
+.op-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  flex-shrink: 0;
+}
+
+/* ── Size ────────────────────────────────────────────────────── */
+
+.op-btn--sm {
+  height: var(--spacing-08);
+  padding: 0 var(--spacing-03);
+  font-size: var(--typography-label-medium-size);
+  line-height: var(--typography-label-medium-line-height);
+  letter-spacing: var(--typography-label-medium-letter-spacing);
+}
+
+.op-btn--md {
+  height: var(--spacing-10);
+  padding: 0 var(--spacing-05);
+  font-size: var(--typography-label-large-size);
+  line-height: var(--typography-label-large-line-height);
+}
+
+.op-btn--lg {
+  height: var(--spacing-12);
+  padding: 0 var(--spacing-06);
+  font-size: var(--typography-label-large-size);
+  line-height: var(--typography-label-large-line-height);
+}
+
+/* sm: 시각적 높이는 32px, 실제 터치 영역은 48px (--touch-target-min) */
+.op-btn--sm::after {
+  content: "";
+  position: absolute;
+  inset: 50% 0 0 0;
+  transform: translateY(-50%);
+  height: var(--touch-target-min);
+  width: 100%;
+}
+
+/* ── Full width ──────────────────────────────────────────────── */
+
+.op-btn--full-width {
+  width: 100%;
+}
+
+/* ── Icon-only (정사각형) ─────────────────────────────────────── */
+
+.op-btn--icon-only.op-btn--sm {
+  width: var(--spacing-08);
+  padding: 0;
+}
+
+.op-btn--icon-only.op-btn--md {
+  width: var(--spacing-10);
+  padding: 0;
+}
+
+.op-btn--icon-only.op-btn--lg {
+  width: var(--spacing-12);
+  padding: 0;
+}
+
+/* ── Variant: filled (Primary) ───────────────────────────────── */
+
+.op-btn--filled {
+  background-color: var(--color-interactive-primary);
+  color: var(--color-text-on-brand);
+}
+
+.op-btn--filled:hover:not(.op-btn--disabled):not(.op-btn--loading) {
+  background-color: var(--color-interactive-hover);
+}
+
+.op-btn--filled:active:not(.op-btn--disabled):not(.op-btn--loading) {
+  background-color: var(--color-interactive-pressed);
+}
+
+/* ── Variant: tonal ──────────────────────────────────────────── */
+
+.op-btn--tonal {
+  background-color: var(--color-brand-subtle);
+  color: var(--color-brand-primary);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.op-btn--tonal::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: transparent;
+  transition: background-color var(--duration-short) var(--motion-standard);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.op-btn--tonal:hover:not(.op-btn--disabled):not(.op-btn--loading)::before {
+  background-color: color-mix(in oklch, var(--color-brand-primary) 8%, transparent);
+}
+
+.op-btn--tonal:active:not(.op-btn--disabled):not(.op-btn--loading)::before {
+  background-color: color-mix(in oklch, var(--color-brand-primary) 12%, transparent);
+}
+
+/* ── Variant: outlined ───────────────────────────────────────── */
+
+.op-btn--outlined {
+  background-color: transparent;
+  color: var(--color-brand-primary);
+  border: 1px solid var(--color-border-default);
+}
+
+.op-btn--outlined:hover:not(.op-btn--disabled):not(.op-btn--loading) {
+  background-color: var(--color-bg-subtle);
+  border-color: var(--color-border-hover);
+}
+
+.op-btn--outlined:focus-visible {
+  border-color: var(--color-border-brand);
+}
+
+/* ── Variant: text ───────────────────────────────────────────── */
+
+.op-btn--text {
+  background-color: transparent;
+  color: var(--color-brand-primary);
+}
+
+.op-btn--text:hover:not(.op-btn--disabled):not(.op-btn--loading) {
+  background-color: var(--color-bg-brand);
+}
+
+/* ── Variant: elevated ───────────────────────────────────────── */
+
+.op-btn--elevated {
+  background-color: var(--color-bg-default);
+  color: var(--color-brand-primary);
+  box-shadow: var(--shadow-01);
+}
+
+.op-btn--elevated:hover:not(.op-btn--disabled):not(.op-btn--loading) {
+  background-color: var(--color-bg-subtle);
+  box-shadow: var(--shadow-02);
+}
+
+/* ── Disabled (opacity 금지 — 전용 토큰만) ────────────────────── */
+
+.op-btn--disabled {
+  cursor: not-allowed;
+}
+
+.op-btn--filled.op-btn--disabled,
+.op-btn--tonal.op-btn--disabled {
+  background-color: var(--color-interactive-disabled);
+  color: var(--color-text-disabled);
+}
+
+.op-btn--outlined.op-btn--disabled {
+  background-color: transparent;
+  color: var(--color-text-disabled);
+  border-color: var(--color-interactive-disabled);
+}
+
+.op-btn--text.op-btn--disabled {
+  background-color: transparent;
+  color: var(--color-text-disabled);
+}
+
+.op-btn--elevated.op-btn--disabled {
+  background-color: var(--color-interactive-disabled);
+  color: var(--color-text-disabled);
+  box-shadow: none;
+}
+
+.op-btn--tonal.op-btn--disabled::before {
+  background-color: transparent;
+}
+
+/* ── Loading ─────────────────────────────────────────────────── */
+
+.op-btn--loading {
+  cursor: wait;
+}
+
+.op-btn--loading .op-btn__label,
+.op-btn--loading .op-btn__icon {
+  visibility: hidden;
+}
+
+.op-btn__spinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1em;
+  height: 1em;
+  margin-top: -0.5em;
+  margin-left: -0.5em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--shape-full);
+  animation: op-btn-spin var(--duration-long) var(--motion-linear) infinite;
+}
+
+@keyframes op-btn-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .op-btn {
+    transition: none;
+  }
+  .op-btn__spinner {
+    animation-duration: calc(var(--duration-long) * 4);
+  }
+}

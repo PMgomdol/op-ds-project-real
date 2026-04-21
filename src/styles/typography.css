@@ -1,0 +1,134 @@
+/* ============================================================
+ * typography.css — M3 타입 스케일 유틸리티 클래스 (15개)
+ * tokens.css의 --typography-* 변수 기반
+ * ============================================================ */
+
+/* ── Display (3) ── */
+
+.op-text-display-lg {
+  font-size: var(--typography-display-large-size);
+  line-height: var(--typography-display-large-line-height);
+  font-weight: var(--typography-display-large-weight);
+  letter-spacing: var(--typography-display-large-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-display-md {
+  font-size: var(--typography-display-medium-size);
+  line-height: var(--typography-display-medium-line-height);
+  font-weight: var(--typography-display-medium-weight);
+  letter-spacing: var(--typography-display-medium-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-display-sm {
+  font-size: var(--typography-display-small-size);
+  line-height: var(--typography-display-small-line-height);
+  font-weight: var(--typography-display-small-weight);
+  letter-spacing: var(--typography-display-small-letter-spacing);
+  font-family: var(--font-family);
+}
+
+/* ── Headline (3) ── */
+
+.op-text-headline-lg {
+  font-size: var(--typography-headline-large-size);
+  line-height: var(--typography-headline-large-line-height);
+  font-weight: var(--typography-headline-large-weight);
+  letter-spacing: var(--typography-headline-large-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-headline-md {
+  font-size: var(--typography-headline-medium-size);
+  line-height: var(--typography-headline-medium-line-height);
+  font-weight: var(--typography-headline-medium-weight);
+  letter-spacing: var(--typography-headline-medium-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-headline-sm {
+  font-size: var(--typography-headline-small-size);
+  line-height: var(--typography-headline-small-line-height);
+  font-weight: var(--typography-headline-small-weight);
+  letter-spacing: var(--typography-headline-small-letter-spacing);
+  font-family: var(--font-family);
+}
+
+/* ── Title (3) ── */
+
+.op-text-title-lg {
+  font-size: var(--typography-title-large-size);
+  line-height: var(--typography-title-large-line-height);
+  font-weight: var(--typography-title-large-weight);
+  letter-spacing: var(--typography-title-large-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-title-md {
+  font-size: var(--typography-title-medium-size);
+  line-height: var(--typography-title-medium-line-height);
+  font-weight: var(--typography-title-medium-weight);
+  letter-spacing: var(--typography-title-medium-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-title-sm {
+  font-size: var(--typography-title-small-size);
+  line-height: var(--typography-title-small-line-height);
+  font-weight: var(--typography-title-small-weight);
+  letter-spacing: var(--typography-title-small-letter-spacing);
+  font-family: var(--font-family);
+}
+
+/* ── Body (3) ── */
+
+.op-text-body-lg {
+  font-size: var(--typography-body-large-size);
+  line-height: var(--typography-body-large-line-height);
+  font-weight: var(--typography-body-large-weight);
+  letter-spacing: var(--typography-body-large-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-body-md {
+  font-size: var(--typography-body-medium-size);
+  line-height: var(--typography-body-medium-line-height);
+  font-weight: var(--typography-body-medium-weight);
+  letter-spacing: var(--typography-body-medium-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-body-sm {
+  font-size: var(--typography-body-small-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-body-small-weight);
+  letter-spacing: var(--typography-body-small-letter-spacing);
+  font-family: var(--font-family);
+}
+
+/* ── Label (3) ── */
+
+.op-text-label-lg {
+  font-size: var(--typography-label-large-size);
+  line-height: var(--typography-label-large-line-height);
+  font-weight: var(--typography-label-large-weight);
+  letter-spacing: var(--typography-label-large-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-label-md {
+  font-size: var(--typography-label-medium-size);
+  line-height: var(--typography-label-medium-line-height);
+  font-weight: var(--typography-label-medium-weight);
+  letter-spacing: var(--typography-label-medium-letter-spacing);
+  font-family: var(--font-family);
+}
+
+.op-text-label-sm {
+  font-size: var(--typography-label-small-size);
+  line-height: var(--typography-label-small-line-height);
+  font-weight: var(--typography-label-small-weight);
+  letter-spacing: var(--typography-label-small-letter-spacing);
+  font-family: var(--font-family);
+}

@@ -1,0 +1,29 @@
+{
+  "$description": "Dark mode 오버라이드 — Light와 다른 값만 포함합니다",
+  "color": {
+    "text": {
+      "default":  { "$value": "{color.palette.system.white}",  "$type": "color" },
+      "subtle":   { "$value": "{color.palette.neutral.N200}",  "$type": "color" },
+      "disabled": { "$value": "{color.palette.neutral.N200}",  "$type": "color" }
+    },
+    "bg": {
+      "default": { "$value": "{color.palette.neutral.N600}",    "$type": "color" },
+      "subtle":  { "$value": "{color.palette.neutral.N500}",    "$type": "color" },
+      "brand":   { "$value": "{color.palette.primary.M600}",   "$type": "color" },
+      "error":   { "$value": "rgba(255,50,87,0.12)",            "$type": "color" },
+      "warning": { "$value": "rgba(238,112,107,0.12)",          "$type": "color" }
+    },
+    "border": {
+      "default": { "$value": "{color.palette.neutral.N400}",   "$type": "color" },
+      "hover":   { "$value": "{color.palette.neutral.N200}",   "$type": "color" }
+    },
+    "brand": {
+      "subtle":  { "$value": "rgba(40,215,210,0.18)",           "$type": "color" }
+    },
+    "interactive": {
+      "hover":    { "$value": "{color.palette.primary.M200}",  "$type": "color" },
+      "pressed":  { "$value": "{color.palette.primary.M100}",  "$type": "color" },
+      "disabled": { "$value": "{color.palette.neutral.N400}",  "$type": "color" }
+    }
+  }
+}

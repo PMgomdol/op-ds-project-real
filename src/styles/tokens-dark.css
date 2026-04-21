@@ -1,0 +1,28 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+.dark {
+  --color-text-default: #ffffff;
+  --color-text-subtle: #b0b8bc;
+  --color-text-disabled: #b0b8bc;
+  --color-bg-default: #29363d;
+  --color-bg-subtle: #3d5060;
+  --color-bg-brand: #0a7874;
+  --color-bg-error: rgba(255, 50, 87, 0.12);
+  --color-bg-warning: rgba(238, 112, 107, 0.12);
+  --color-border-default: #60707a;
+  --color-border-hover: #b0b8bc;
+  --color-brand-subtle: rgba(40, 215, 210, 0.18);
+  --color-interactive-hover: #6ddedd;
+  --color-interactive-pressed: #a8ebea;
+  --color-interactive-disabled: #60707a;
+}
+
+/* ── Shadows (dark: none) ── */
+.dark {
+  --shadow-01: none;
+  --shadow-02: none;
+  --shadow-03: none;
+  --shadow-04: none;
+}

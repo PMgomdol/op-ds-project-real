@@ -1,0 +1,60 @@
+[
+  {
+    "id": "light-openpath",
+    "name": "Light / Openpath",
+    "selectedTokenSets": {
+      "global": "source",
+      "semantic-light": "enabled",
+      "brand-openpath": "enabled",
+      "spacing": "enabled",
+      "shape": "enabled",
+      "motion": "enabled",
+      "typography": "enabled"
+    },
+    "group": "Mode × Brand"
+  },
+  {
+    "id": "light-duotone",
+    "name": "Light / Duotone",
+    "selectedTokenSets": {
+      "global": "source",
+      "semantic-light": "enabled",
+      "brand-duotone": "enabled",
+      "spacing": "enabled",
+      "shape": "enabled",
+      "motion": "enabled",
+      "typography": "enabled"
+    },
+    "group": "Mode × Brand"
+  },
+  {
+    "id": "dark-openpath",
+    "name": "Dark / Openpath",
+    "selectedTokenSets": {
+      "global": "source",
+      "semantic-light": "enabled",
+      "semantic-dark": "enabled",
+      "brand-openpath": "enabled",
+      "spacing": "enabled",
+      "shape": "enabled",
+      "motion": "enabled",
+      "typography": "enabled"
+    },
+    "group": "Mode × Brand"
+  },
+  {
+    "id": "dark-duotone",
+    "name": "Dark / Duotone",
+    "selectedTokenSets": {
+      "global": "source",
+      "semantic-light": "enabled",
+      "semantic-dark": "enabled",
+      "brand-duotone": "enabled",
+      "spacing": "enabled",
+      "shape": "enabled",
+      "motion": "enabled",
+      "typography": "enabled"
+    },
+    "group": "Mode × Brand"
+  }
+]

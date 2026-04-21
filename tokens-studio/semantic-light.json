@@ -1,0 +1,104 @@
+{
+  "color": {
+    "brand": {
+      "primary": {
+        "value": "{palette.primary.M300}",
+        "type": "color"
+      },
+      "subtle": {
+        "value": "{palette.primary.M50}",
+        "type": "color"
+      }
+    },
+    "text": {
+      "default": {
+        "value": "{palette.neutral.N600}",
+        "type": "color"
+      },
+      "subtle": {
+        "value": "{palette.neutral.N300}",
+        "type": "color"
+      },
+      "disabled": {
+        "value": "{palette.neutral.N300}",
+        "type": "color"
+      },
+      "on-brand": {
+        "value": "{palette.neutral.N600}",
+        "type": "color"
+      },
+      "inverse": {
+        "value": "{palette.system.white}",
+        "type": "color"
+      }
+    },
+    "bg": {
+      "default": {
+        "value": "{palette.system.white}",
+        "type": "color"
+      },
+      "subtle": {
+        "value": "{palette.neutral.N20}",
+        "type": "color"
+      },
+      "brand": {
+        "value": "{palette.primary.M20}",
+        "type": "color"
+      },
+      "error": {
+        "value": "#FFF0F3",
+        "type": "color"
+      },
+      "warning": {
+        "value": "#FFF8F0",
+        "type": "color"
+      }
+    },
+    "border": {
+      "default": {
+        "value": "{palette.neutral.N100}",
+        "type": "color"
+      },
+      "brand": {
+        "value": "{palette.primary.M300}",
+        "type": "color"
+      },
+      "hover": {
+        "value": "{palette.neutral.N300}",
+        "type": "color"
+      }
+    },
+    "status": {
+      "error": {
+        "value": "{palette.system.error}",
+        "type": "color"
+      },
+      "success": {
+        "value": "{palette.system.success}",
+        "type": "color"
+      },
+      "warning": {
+        "value": "{palette.system.warning}",
+        "type": "color"
+      }
+    },
+    "interactive": {
+      "primary": {
+        "value": "{palette.primary.M300}",
+        "type": "color"
+      },
+      "hover": {
+        "value": "{palette.primary.M400}",
+        "type": "color"
+      },
+      "pressed": {
+        "value": "{palette.primary.M500}",
+        "type": "color"
+      },
+      "disabled": {
+        "value": "{palette.neutral.N100}",
+        "type": "color"
+      }
+    }
+  }
+}

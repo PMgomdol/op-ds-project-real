@@ -1,0 +1,35 @@
+/* ============================================================
+ * global.css — 전역 스타일 (토큰 기반)
+ * tokens.css가 먼저 로드되어야 합니다
+ * ============================================================ */
+
+/* ── Focus ring (전역 접근성) ── */
+:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+/* ── Selection ── */
+::selection {
+  background-color: var(--color-brand-subtle);
+  color: var(--color-text-default);
+}
+
+/* ── Scrollbar (선택적) ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-subtle);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-default);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-subtle);
+}

@@ -1,0 +1,104 @@
+{
+  "typography": {
+    "display": {
+      "large": {
+        "size":           { "$value": "57px",    "$type": "dimension" },
+        "line-height":    { "$value": "64px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "-0.25px", "$type": "dimension" }
+      },
+      "medium": {
+        "size":           { "$value": "45px",    "$type": "dimension" },
+        "line-height":    { "$value": "52px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0px",     "$type": "dimension" }
+      },
+      "small": {
+        "size":           { "$value": "36px",    "$type": "dimension" },
+        "line-height":    { "$value": "44px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0px",     "$type": "dimension" }
+      }
+    },
+    "headline": {
+      "large": {
+        "size":           { "$value": "32px",    "$type": "dimension" },
+        "line-height":    { "$value": "40px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0px",     "$type": "dimension" }
+      },
+      "medium": {
+        "size":           { "$value": "28px",    "$type": "dimension" },
+        "line-height":    { "$value": "36px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0px",     "$type": "dimension" }
+      },
+      "small": {
+        "size":           { "$value": "24px",    "$type": "dimension" },
+        "line-height":    { "$value": "32px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0px",     "$type": "dimension" }
+      }
+    },
+    "title": {
+      "large": {
+        "size":           { "$value": "22px",    "$type": "dimension" },
+        "line-height":    { "$value": "28px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0px",     "$type": "dimension" }
+      },
+      "medium": {
+        "size":           { "$value": "16px",    "$type": "dimension" },
+        "line-height":    { "$value": "24px",    "$type": "dimension" },
+        "weight":         { "$value": 500,       "$type": "number" },
+        "letter-spacing": { "$value": "0.15px",  "$type": "dimension" }
+      },
+      "small": {
+        "size":           { "$value": "14px",    "$type": "dimension" },
+        "line-height":    { "$value": "20px",    "$type": "dimension" },
+        "weight":         { "$value": 500,       "$type": "number" },
+        "letter-spacing": { "$value": "0.1px",   "$type": "dimension" }
+      }
+    },
+    "body": {
+      "large": {
+        "size":           { "$value": "16px",    "$type": "dimension" },
+        "line-height":    { "$value": "24px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0.5px",   "$type": "dimension" }
+      },
+      "medium": {
+        "size":           { "$value": "14px",    "$type": "dimension" },
+        "line-height":    { "$value": "20px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0.25px",  "$type": "dimension" }
+      },
+      "small": {
+        "size":           { "$value": "12px",    "$type": "dimension" },
+        "line-height":    { "$value": "16px",    "$type": "dimension" },
+        "weight":         { "$value": 400,       "$type": "number" },
+        "letter-spacing": { "$value": "0.4px",   "$type": "dimension" }
+      }
+    },
+    "label": {
+      "large": {
+        "size":           { "$value": "14px",    "$type": "dimension" },
+        "line-height":    { "$value": "20px",    "$type": "dimension" },
+        "weight":         { "$value": 500,       "$type": "number" },
+        "letter-spacing": { "$value": "0.1px",   "$type": "dimension" }
+      },
+      "medium": {
+        "size":           { "$value": "12px",    "$type": "dimension" },
+        "line-height":    { "$value": "16px",    "$type": "dimension" },
+        "weight":         { "$value": 500,       "$type": "number" },
+        "letter-spacing": { "$value": "0.5px",   "$type": "dimension" }
+      },
+      "small": {
+        "size":           { "$value": "11px",    "$type": "dimension" },
+        "line-height":    { "$value": "16px",    "$type": "dimension" },
+        "weight":         { "$value": 500,       "$type": "number" },
+        "letter-spacing": { "$value": "0.5px",   "$type": "dimension" }
+      }
+    }
+  }
+}

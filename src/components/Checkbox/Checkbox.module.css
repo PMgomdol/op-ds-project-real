@@ -1,0 +1,163 @@
+/* ──────────────────────────────────────────────────────────────
+ * OPENPATH DS — Checkbox (M3-aligned)
+ * 사각 shape-xs, native input 숨김, ✓/─ SVG stroke로 표현.
+ * ────────────────────────────────────────────────────────────── */
+
+.op-cb {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--spacing-02);
+  cursor: pointer;
+  font-family: var(--font-family);
+  color: var(--color-text-default);
+  min-height: var(--touch-target-min);
+  padding-block: var(--spacing-02);
+}
+
+.op-cb--disabled {
+  cursor: not-allowed;
+}
+
+.op-cb__input {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+  margin: 0;
+}
+
+/* ── Box (시각 사각형) ────────────────────────────────────────── */
+
+.op-cb__box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--color-border-default);
+  border-radius: var(--shape-xs);
+  background-color: transparent;
+  color: var(--color-text-on-brand);
+  transition:
+    border-color var(--duration-short) var(--motion-standard),
+    background-color var(--duration-short) var(--motion-standard);
+}
+
+.op-cb__check {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  opacity: 0;
+  transition: opacity var(--duration-short) var(--motion-standard);
+}
+
+/* ── Checked / Indeterminate ─────────────────────────────────── */
+
+.op-cb__input:checked + .op-cb__box,
+.op-cb__input:indeterminate + .op-cb__box {
+  border-color: var(--color-interactive-primary);
+  background-color: var(--color-interactive-primary);
+}
+
+.op-cb__input:checked + .op-cb__box > .op-cb__check--checked,
+.op-cb__input:indeterminate + .op-cb__box > .op-cb__check--indeterminate {
+  opacity: 1;
+}
+
+/* indeterminate이 true면 체크 아이콘은 숨겨야 하므로 순서상 indeterminate 우선 */
+.op-cb__input:indeterminate + .op-cb__box > .op-cb__check--checked {
+  opacity: 0;
+}
+
+/* ── Hover ───────────────────────────────────────────────────── */
+
+.op-cb:hover:not(.op-cb--disabled) .op-cb__box {
+  border-color: var(--color-border-hover);
+}
+
+.op-cb:hover:not(.op-cb--disabled) .op-cb__input:checked + .op-cb__box,
+.op-cb:hover:not(.op-cb--disabled) .op-cb__input:indeterminate + .op-cb__box {
+  border-color: var(--color-interactive-hover);
+  background-color: var(--color-interactive-hover);
+}
+
+/* ── Focus ring ──────────────────────────────────────────────── */
+
+.op-cb__input:focus-visible + .op-cb__box {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+/* ── Disabled ────────────────────────────────────────────────── */
+
+.op-cb--disabled .op-cb__box {
+  border-color: var(--color-interactive-disabled);
+  background-color: transparent;
+}
+
+.op-cb--disabled .op-cb__input:checked + .op-cb__box,
+.op-cb--disabled .op-cb__input:indeterminate + .op-cb__box {
+  border-color: var(--color-interactive-disabled);
+  background-color: var(--color-interactive-disabled);
+  color: var(--color-text-disabled);
+}
+
+.op-cb--disabled .op-cb__label,
+.op-cb--disabled .op-cb__helper {
+  color: var(--color-text-disabled);
+}
+
+/* ── Label + helper ──────────────────────────────────────────── */
+
+.op-cb__content {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+}
+
+.op-cb__label {
+  font-size: var(--typography-body-medium-size);
+  line-height: var(--typography-body-medium-line-height);
+  letter-spacing: var(--typography-body-medium-letter-spacing);
+  color: var(--color-text-default);
+  user-select: none;
+}
+
+.op-cb__helper {
+  font-size: var(--typography-body-small-size);
+  line-height: var(--typography-body-small-line-height);
+  letter-spacing: var(--typography-body-small-letter-spacing);
+  color: var(--color-text-subtle);
+}
+
+/* ── Size ────────────────────────────────────────────────────── */
+
+.op-cb--sm .op-cb__box {
+  width: var(--spacing-04);
+  height: var(--spacing-04);
+}
+
+.op-cb--md .op-cb__box {
+  width: var(--spacing-05);
+  height: var(--spacing-05);
+}
+
+.op-cb--lg .op-cb__box {
+  width: var(--spacing-06);
+  height: var(--spacing-06);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .op-cb__box,
+  .op-cb__check {
+    transition: none;
+  }
+}

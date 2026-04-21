@@ -1,0 +1,164 @@
+/* ──────────────────────────────────────────────────────────────
+ * OPENPATH DS — Radio (M3-aligned)
+ * native input은 숨기고 커스텀 원형 그래픽으로 표현.
+ * label 전체가 클릭 가능한 타겟.
+ * ────────────────────────────────────────────────────────────── */
+
+.op-radio {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--spacing-02);
+  cursor: pointer;
+  font-family: var(--font-family);
+  color: var(--color-text-default);
+  min-height: var(--touch-target-min);
+  padding-block: var(--spacing-02);
+}
+
+.op-radio--disabled {
+  cursor: not-allowed;
+}
+
+/* native input 접근성 유지하되 시각적으로 숨김 */
+.op-radio__input {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+  margin: 0;
+}
+
+/* ── Circle (시각 원) ────────────────────────────────────────── */
+
+.op-radio__circle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--color-border-default);
+  border-radius: var(--shape-full);
+  background-color: transparent;
+  transition:
+    border-color var(--duration-short) var(--motion-standard),
+    background-color var(--duration-short) var(--motion-standard);
+}
+
+.op-radio__dot {
+  border-radius: var(--shape-full);
+  background-color: var(--color-interactive-primary);
+  transform: scale(0);
+  transition: transform var(--duration-short) var(--motion-standard);
+}
+
+/* ── Checked state ───────────────────────────────────────────── */
+
+.op-radio__input:checked + .op-radio__circle {
+  border-color: var(--color-interactive-primary);
+}
+
+.op-radio__input:checked + .op-radio__circle > .op-radio__dot {
+  transform: scale(1);
+}
+
+/* ── Hover ───────────────────────────────────────────────────── */
+
+.op-radio:hover:not(.op-radio--disabled) .op-radio__circle {
+  border-color: var(--color-border-hover);
+}
+
+.op-radio:hover:not(.op-radio--disabled) .op-radio__input:checked + .op-radio__circle {
+  border-color: var(--color-interactive-hover);
+}
+
+.op-radio:hover:not(.op-radio--disabled) .op-radio__input:checked + .op-radio__circle > .op-radio__dot {
+  background-color: var(--color-interactive-hover);
+}
+
+/* ── Focus ring ──────────────────────────────────────────────── */
+
+.op-radio__input:focus-visible + .op-radio__circle {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+/* ── Disabled (opacity 금지) ──────────────────────────────────── */
+
+.op-radio--disabled .op-radio__circle,
+.op-radio--disabled .op-radio__input:checked + .op-radio__circle {
+  border-color: var(--color-interactive-disabled);
+}
+
+.op-radio--disabled .op-radio__dot,
+.op-radio--disabled .op-radio__input:checked + .op-radio__circle > .op-radio__dot {
+  background-color: var(--color-interactive-disabled);
+}
+
+.op-radio--disabled .op-radio__label,
+.op-radio--disabled .op-radio__helper {
+  color: var(--color-text-disabled);
+}
+
+/* ── Label + helper ──────────────────────────────────────────── */
+
+.op-radio__content {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+}
+
+.op-radio__label {
+  font-size: var(--typography-body-medium-size);
+  line-height: var(--typography-body-medium-line-height);
+  letter-spacing: var(--typography-body-medium-letter-spacing);
+  color: var(--color-text-default);
+  user-select: none;
+}
+
+.op-radio__helper {
+  font-size: var(--typography-body-small-size);
+  line-height: var(--typography-body-small-line-height);
+  letter-spacing: var(--typography-body-small-letter-spacing);
+  color: var(--color-text-subtle);
+}
+
+/* ── Size ────────────────────────────────────────────────────── */
+
+.op-radio--sm .op-radio__circle {
+  width: var(--spacing-04);
+  height: var(--spacing-04);
+}
+
+.op-radio--sm .op-radio__dot {
+  width: var(--spacing-02);
+  height: var(--spacing-02);
+}
+
+.op-radio--md .op-radio__circle {
+  width: var(--spacing-05);
+  height: var(--spacing-05);
+}
+
+.op-radio--md .op-radio__dot {
+  width: var(--spacing-03);
+  height: var(--spacing-03);
+}
+
+.op-radio--lg .op-radio__circle {
+  width: var(--spacing-06);
+  height: var(--spacing-06);
+}
+
+.op-radio--lg .op-radio__dot {
+  width: var(--spacing-04);
+  height: var(--spacing-04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .op-radio__circle,
+  .op-radio__dot {
+    transition: none;
+  }
+}

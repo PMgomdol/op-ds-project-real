@@ -1,0 +1,144 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-brand-primary: #28d7d2;
+  --color-brand-subtle: #d6f5f5;
+  --color-text-default: #29363d;
+  --color-text-subtle: #889298;
+  --color-text-disabled: #889298;
+  --color-text-on-brand: #29363d;
+  --color-text-inverse: #ffffff;
+  --color-bg-default: #ffffff;
+  --color-bg-subtle: #f4f5f5;
+  --color-bg-brand: #f3fcfc;
+  --color-bg-error: #fff0f3;
+  --color-bg-warning: #fff8f0;
+  --color-border-default: #d8dcde;
+  --color-border-brand: #28d7d2;
+  --color-border-hover: #889298;
+  --color-status-error: #ff3257;
+  --color-status-success: #28d7d2;
+  --color-status-warning: #ee706b;
+  --color-interactive-primary: #28d7d2;
+  --color-interactive-hover: #1bb8b3;
+  --color-interactive-pressed: #0f9b96;
+  --color-interactive-disabled: #d8dcde;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-14: 56px;
+  --spacing-01: 4px;
+  --spacing-02: 8px;
+  --spacing-03: 12px;
+  --spacing-04: 16px;
+  --spacing-05: 20px;
+  --spacing-06: 24px;
+  --spacing-08: 32px;
+  --shape-xs: 4px;
+  --shape-sm: 8px;
+  --shape-md: 12px;
+  --shape-lg: 16px;
+  --shape-xl: 28px;
+  --shape-full: 9999px;
+  --motion-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-decelerate: cubic-bezier(0, 0, 0, 1);
+  --motion-accelerate: cubic-bezier(0.3, 0, 1, 1);
+  --motion-linear: linear;
+  --duration-short: 100ms;
+  --duration-medium: 250ms;
+  --duration-long: 400ms;
+  --typography-display-large-size: 57px;
+  --typography-display-large-line-height: 64px;
+  --typography-display-large-weight: 400;
+  --typography-display-large-letter-spacing: -0.25px;
+  --typography-display-medium-size: 45px;
+  --typography-display-medium-line-height: 52px;
+  --typography-display-medium-weight: 400;
+  --typography-display-medium-letter-spacing: 0;
+  --typography-display-small-size: 36px;
+  --typography-display-small-line-height: 44px;
+  --typography-display-small-weight: 400;
+  --typography-display-small-letter-spacing: 0;
+  --typography-headline-large-size: 32px;
+  --typography-headline-large-line-height: 40px;
+  --typography-headline-large-weight: 400;
+  --typography-headline-large-letter-spacing: 0;
+  --typography-headline-medium-size: 28px;
+  --typography-headline-medium-line-height: 36px;
+  --typography-headline-medium-weight: 400;
+  --typography-headline-medium-letter-spacing: 0;
+  --typography-headline-small-size: 24px;
+  --typography-headline-small-line-height: 32px;
+  --typography-headline-small-weight: 400;
+  --typography-headline-small-letter-spacing: 0;
+  --typography-title-large-size: 22px;
+  --typography-title-large-line-height: 28px;
+  --typography-title-large-weight: 400;
+  --typography-title-large-letter-spacing: 0;
+  --typography-title-medium-size: 16px;
+  --typography-title-medium-line-height: 24px;
+  --typography-title-medium-weight: 500;
+  --typography-title-medium-letter-spacing: 0.15px;
+  --typography-title-small-size: 14px;
+  --typography-title-small-line-height: 20px;
+  --typography-title-small-weight: 500;
+  --typography-title-small-letter-spacing: 0.1px;
+  --typography-body-large-size: 16px;
+  --typography-body-large-line-height: 24px;
+  --typography-body-large-weight: 400;
+  --typography-body-large-letter-spacing: 0.5px;
+  --typography-body-medium-size: 14px;
+  --typography-body-medium-line-height: 20px;
+  --typography-body-medium-weight: 400;
+  --typography-body-medium-letter-spacing: 0.25px;
+  --typography-body-small-size: 12px;
+  --typography-body-small-line-height: 16px;
+  --typography-body-small-weight: 400;
+  --typography-body-small-letter-spacing: 0.4px;
+  --typography-label-large-size: 14px;
+  --typography-label-large-line-height: 20px;
+  --typography-label-large-weight: 500;
+  --typography-label-large-letter-spacing: 0.1px;
+  --typography-label-medium-size: 12px;
+  --typography-label-medium-line-height: 16px;
+  --typography-label-medium-weight: 500;
+  --typography-label-medium-letter-spacing: 0.5px;
+  --typography-label-small-size: 11px;
+  --typography-label-small-line-height: 16px;
+  --typography-label-small-weight: 500;
+  --typography-label-small-letter-spacing: 0.5px;
+}
+
+/* ── Shadows (직접 관리 — SD 미포함) ── */
+:root {
+  --shadow-01: 0 1px 4px rgba(21,27,30,0.08);
+  --shadow-02: 0 2px 8px rgba(21,27,30,0.12);
+  --shadow-03: 0 4px 16px rgba(21,27,30,0.12);
+  --shadow-04: 0 8px 24px rgba(21,27,30,0.20);
+}
+
+/* ── Typography & font (직접 관리 — SD 미포함) ── */
+:root {
+  --font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --touch-target-min: 3rem;
+}

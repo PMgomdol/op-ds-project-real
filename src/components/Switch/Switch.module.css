@@ -1,0 +1,193 @@
+/* ──────────────────────────────────────────────────────────────
+ * OPENPATH DS — Switch (M3-aligned)
+ * Track width = 2 × height, Thumb translateX로 위치 전환.
+ * role="switch"는 JSX에서 지정.
+ * ────────────────────────────────────────────────────────────── */
+
+.op-sw {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-03);
+  cursor: pointer;
+  font-family: var(--font-family);
+  color: var(--color-text-default);
+  min-height: var(--touch-target-min);
+  padding-block: var(--spacing-02);
+}
+
+.op-sw--label-left {
+  flex-direction: row-reverse;
+}
+
+.op-sw--disabled {
+  cursor: not-allowed;
+}
+
+.op-sw__input {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+  margin: 0;
+}
+
+/* ── Track (배경 바) ─────────────────────────────────────────── */
+
+.op-sw__track {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  background-color: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--shape-full);
+  transition:
+    background-color var(--duration-short) var(--motion-standard),
+    border-color var(--duration-short) var(--motion-standard);
+}
+
+/* ── Thumb (핸들) ────────────────────────────────────────────── */
+
+.op-sw__thumb {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  background-color: var(--color-border-default);
+  border-radius: var(--shape-full);
+  transform: translate(0, -50%);
+  transition:
+    transform var(--duration-short) var(--motion-standard),
+    background-color var(--duration-short) var(--motion-standard);
+}
+
+/* ── Checked state ───────────────────────────────────────────── */
+
+.op-sw__input:checked + .op-sw__track {
+  background-color: var(--color-interactive-primary);
+  border-color: var(--color-interactive-primary);
+}
+
+.op-sw__input:checked + .op-sw__track > .op-sw__thumb {
+  background-color: var(--color-text-on-brand);
+}
+
+/* ── Hover ───────────────────────────────────────────────────── */
+
+.op-sw:hover:not(.op-sw--disabled) .op-sw__track {
+  border-color: var(--color-border-hover);
+}
+
+.op-sw:hover:not(.op-sw--disabled) .op-sw__input:checked + .op-sw__track {
+  background-color: var(--color-interactive-hover);
+  border-color: var(--color-interactive-hover);
+}
+
+/* ── Focus ring ──────────────────────────────────────────────── */
+
+.op-sw__input:focus-visible + .op-sw__track {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+/* ── Disabled ────────────────────────────────────────────────── */
+
+.op-sw--disabled .op-sw__track,
+.op-sw--disabled .op-sw__input:checked + .op-sw__track {
+  background-color: var(--color-bg-subtle);
+  border-color: var(--color-interactive-disabled);
+}
+
+.op-sw--disabled .op-sw__thumb,
+.op-sw--disabled .op-sw__input:checked + .op-sw__track > .op-sw__thumb {
+  background-color: var(--color-interactive-disabled);
+}
+
+.op-sw--disabled .op-sw__label,
+.op-sw--disabled .op-sw__helper {
+  color: var(--color-text-disabled);
+}
+
+/* ── Label + helper ──────────────────────────────────────────── */
+
+.op-sw__content {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+}
+
+.op-sw__label {
+  font-size: var(--typography-body-medium-size);
+  line-height: var(--typography-body-medium-line-height);
+  letter-spacing: var(--typography-body-medium-letter-spacing);
+  color: var(--color-text-default);
+  user-select: none;
+}
+
+.op-sw__helper {
+  font-size: var(--typography-body-small-size);
+  line-height: var(--typography-body-small-line-height);
+  letter-spacing: var(--typography-body-small-letter-spacing);
+  color: var(--color-text-subtle);
+}
+
+/* ── Size ────────────────────────────────────────────────────── */
+
+/*
+ * sm: track 32×16, thumb 12 (offset 2), translateX 16
+ * md: track 40×20, thumb 16 (offset 2), translateX 20
+ * lg: track 48×24, thumb 20 (offset 2), translateX 24
+ */
+
+.op-sw--sm .op-sw__track {
+  width: var(--spacing-08);
+  height: var(--spacing-04);
+}
+
+.op-sw--sm .op-sw__thumb {
+  width: var(--spacing-03);
+  height: var(--spacing-03);
+  margin-left: var(--spacing-01);
+}
+
+.op-sw--sm .op-sw__input:checked + .op-sw__track > .op-sw__thumb {
+  transform: translate(var(--spacing-04), -50%);
+}
+
+.op-sw--md .op-sw__track {
+  width: var(--spacing-10);
+  height: var(--spacing-05);
+}
+
+.op-sw--md .op-sw__thumb {
+  width: var(--spacing-04);
+  height: var(--spacing-04);
+  margin-left: var(--spacing-01);
+}
+
+.op-sw--md .op-sw__input:checked + .op-sw__track > .op-sw__thumb {
+  transform: translate(var(--spacing-05), -50%);
+}
+
+.op-sw--lg .op-sw__track {
+  width: var(--spacing-12);
+  height: var(--spacing-06);
+}
+
+.op-sw--lg .op-sw__thumb {
+  width: var(--spacing-05);
+  height: var(--spacing-05);
+  margin-left: var(--spacing-01);
+}
+
+.op-sw--lg .op-sw__input:checked + .op-sw__track > .op-sw__thumb {
+  transform: translate(var(--spacing-06), -50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .op-sw__track,
+  .op-sw__thumb {
+    transition: none;
+  }
+}

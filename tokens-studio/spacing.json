@@ -1,0 +1,44 @@
+{
+  "spacing": {
+    "01": {
+      "value": "4px",
+      "type": "spacing"
+    },
+    "02": {
+      "value": "8px",
+      "type": "spacing"
+    },
+    "03": {
+      "value": "12px",
+      "type": "spacing"
+    },
+    "04": {
+      "value": "16px",
+      "type": "spacing"
+    },
+    "05": {
+      "value": "20px",
+      "type": "spacing"
+    },
+    "06": {
+      "value": "24px",
+      "type": "spacing"
+    },
+    "07": {
+      "value": "28px",
+      "type": "spacing"
+    },
+    "08": {
+      "value": "32px",
+      "type": "spacing"
+    },
+    "09": {
+      "value": "36px",
+      "type": "spacing"
+    },
+    "10": {
+      "value": "40px",
+      "type": "spacing"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "motion": {
+    "standard":   { "value": "cubic-bezier(0.2, 0, 0, 1)", "type": "cubicBezier" },
+    "decelerate": { "value": "cubic-bezier(0, 0, 0, 1)",   "type": "cubicBezier" },
+    "accelerate": { "value": "cubic-bezier(0.3, 0, 1, 1)", "type": "cubicBezier" },
+    "linear":     { "value": "linear",                      "type": "cubicBezier" }
+  },
+  "duration": {
+    "short":  { "value": "100ms", "type": "duration" },
+    "medium": { "value": "250ms", "type": "duration" },
+    "long":   { "value": "400ms", "type": "duration" }
+  }
+}

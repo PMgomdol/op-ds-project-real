@@ -1,0 +1,124 @@
+{
+  "palette": {
+    "primary": {
+      "M20": {
+        "value": "#F3FCFC",
+        "type": "color"
+      },
+      "M50": {
+        "value": "#D6F5F5",
+        "type": "color"
+      },
+      "M100": {
+        "value": "#A8EBEA",
+        "type": "color"
+      },
+      "M200": {
+        "value": "#6DDEDD",
+        "type": "color"
+      },
+      "M300": {
+        "value": "#28D7D2",
+        "type": "color"
+      },
+      "M400": {
+        "value": "#1BB8B3",
+        "type": "color"
+      },
+      "M500": {
+        "value": "#0F9490",
+        "type": "color"
+      },
+      "M600": {
+        "value": "#156565",
+        "type": "color"
+      }
+    },
+    "duotone": {
+      "D20": {
+        "value": "#FFF1F1",
+        "type": "color"
+      },
+      "D50": {
+        "value": "#FFDADA",
+        "type": "color"
+      },
+      "D100": {
+        "value": "#FFB3B3",
+        "type": "color"
+      },
+      "D200": {
+        "value": "#FF8E8E",
+        "type": "color"
+      },
+      "D300": {
+        "value": "#FE6565",
+        "type": "color"
+      },
+      "D400": {
+        "value": "#E54D4D",
+        "type": "color"
+      },
+      "D500": {
+        "value": "#C93838",
+        "type": "color"
+      },
+      "D600": {
+        "value": "#A02828",
+        "type": "color"
+      }
+    },
+    "neutral": {
+      "N20": {
+        "value": "#F4F5F5",
+        "type": "color"
+      },
+      "N100": {
+        "value": "#D8DCDE",
+        "type": "color"
+      },
+      "N200": {
+        "value": "#B0B8BC",
+        "type": "color"
+      },
+      "N300": {
+        "value": "#889298",
+        "type": "color"
+      },
+      "N400": {
+        "value": "#60707A",
+        "type": "color"
+      },
+      "N500": {
+        "value": "#3D5060",
+        "type": "color"
+      },
+      "N600": {
+        "value": "#29363D",
+        "type": "color"
+      }
+    },
+    "system": {
+      "error": {
+        "value": "#FF3257",
+        "type": "color"
+      },
+      "success": {
+        "value": "#28D7D2",
+        "type": "color"
+      },
+      "warning": {
+        "value": "#EE706B",
+        "type": "color"
+      },
+      "black": {
+        "value": "#151B1E",
+        "type": "color"
+      },
+      "white": {
+        "value": "#FFFFFF",
+        "type": "color"
+      }
+    }
+  }
+}

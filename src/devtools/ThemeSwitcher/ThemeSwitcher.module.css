@@ -1,0 +1,72 @@
+.switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  padding: var(--spacing-02) var(--spacing-03);
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--shape-xl);
+}
+
+.group {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-01);
+}
+
+.divider {
+  width: 1px;
+  height: 1.25rem;
+  background: var(--color-border-default);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-target-min);
+  min-width: var(--touch-target-min);
+  padding: var(--spacing-01) var(--spacing-03);
+  border-radius: var(--shape-lg);
+  font-family: var(--font-family);
+  font-size: var(--typography-label-medium-size);
+  font-weight: var(--typography-label-medium-weight);
+  letter-spacing: var(--typography-label-medium-letter-spacing);
+  color: var(--color-text-subtle);
+  cursor: pointer;
+  transition: background var(--duration-short) var(--motion-standard),
+              color var(--duration-short) var(--motion-standard);
+  background: transparent;
+  border: none;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background: var(--color-bg-default);
+  color: var(--color-text-default);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+/* BEM: --active modifier */
+.btn--active {
+  background: var(--color-brand-primary);
+  color: var(--color-text-on-brand);
+  font-weight: var(--font-weight-semibold);
+}
+
+.btn--active:hover {
+  background: var(--color-interactive-hover);
+  color: var(--color-text-on-brand);
+}
+
+.status {
+  font-family: var(--font-family);
+  font-size: var(--typography-label-small-size);
+  color: var(--color-text-subtle);
+  padding: 0 var(--spacing-02);
+  white-space: nowrap;
+}

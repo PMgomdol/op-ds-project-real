@@ -1,0 +1,13 @@
+{
+  "tokenSetOrder": [
+    "global",
+    "semantic-light",
+    "semantic-dark",
+    "brand-openpath",
+    "brand-duotone",
+    "spacing",
+    "shape",
+    "motion",
+    "typography"
+  ]
+}

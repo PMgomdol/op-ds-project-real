@@ -1,0 +1,28 @@
+{
+  "color": {
+    "brand": {
+      "subtle":   { "value": "rgba(40,215,210,0.18)", "type": "color" }
+    },
+    "text": {
+      "default":  { "value": "{palette.system.white}", "type": "color" },
+      "subtle":   { "value": "{palette.neutral.N200}", "type": "color" },
+      "disabled": { "value": "{palette.neutral.N200}", "type": "color" }
+    },
+    "bg": {
+      "default":  { "value": "{palette.neutral.N600}", "type": "color" },
+      "subtle":   { "value": "{palette.neutral.N500}", "type": "color" },
+      "brand":    { "value": "{palette.primary.M600}", "type": "color" },
+      "error":    { "value": "rgba(255,50,87,0.12)",   "type": "color" },
+      "warning":  { "value": "rgba(238,112,107,0.12)", "type": "color" }
+    },
+    "border": {
+      "default":  { "value": "{palette.neutral.N400}", "type": "color" },
+      "hover":    { "value": "{palette.neutral.N200}", "type": "color" }
+    },
+    "interactive": {
+      "hover":    { "value": "{palette.primary.M200}", "type": "color" },
+      "pressed":  { "value": "{palette.primary.M100}", "type": "color" },
+      "disabled": { "value": "{palette.neutral.N400}", "type": "color" }
+    }
+  }
+}

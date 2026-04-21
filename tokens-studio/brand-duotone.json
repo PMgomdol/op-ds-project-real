@@ -1,0 +1,19 @@
+{
+  "color": {
+    "brand": {
+      "primary":  { "value": "{palette.duotone.D300}", "type": "color" },
+      "subtle":   { "value": "{palette.duotone.D50}",  "type": "color" }
+    },
+    "interactive": {
+      "primary":  { "value": "{palette.duotone.D300}", "type": "color" },
+      "hover":    { "value": "{palette.duotone.D400}", "type": "color" },
+      "pressed":  { "value": "{palette.duotone.D500}", "type": "color" }
+    },
+    "bg": {
+      "brand":    { "value": "{palette.duotone.D20}",  "type": "color" }
+    },
+    "border": {
+      "brand":    { "value": "{palette.duotone.D300}", "type": "color" }
+    }
+  }
+}

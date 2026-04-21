@@ -1,0 +1,203 @@
+/* ──────────────────────────────────────────────────────────────
+ * OPENPATH DS — Chip (M3-aligned)
+ * assist / filter / input / suggestion 4종, sm/md 2종.
+ * 모든 색상·크기는 Semantic Token만 참조.
+ * ────────────────────────────────────────────────────────────── */
+
+.op-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-02);
+  border-radius: var(--shape-sm);
+  font-family: var(--font-family);
+  font-weight: var(--typography-label-large-weight);
+  letter-spacing: var(--typography-label-large-letter-spacing);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+  color: var(--color-text-default);
+  transition:
+    background-color var(--duration-short) var(--motion-standard),
+    color var(--duration-short) var(--motion-standard),
+    box-shadow var(--duration-short) var(--motion-standard);
+}
+
+.op-chip:focus {
+  outline: none;
+}
+
+.op-chip:focus-visible {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+.op-chip--disabled {
+  cursor: not-allowed;
+  color: var(--color-text-disabled);
+}
+
+.op-chip__label {
+  display: inline-block;
+  line-height: 1;
+}
+
+.op-chip__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--spacing-04);
+  height: var(--spacing-04);
+  color: inherit;
+}
+
+/* ── Size ────────────────────────────────────────────────────── */
+
+.op-chip--sm {
+  height: var(--spacing-06);
+  padding: 0 var(--spacing-02);
+  font-size: var(--typography-label-small-size);
+  line-height: var(--typography-label-small-line-height);
+}
+
+.op-chip--md {
+  height: var(--spacing-08);
+  padding: 0 var(--spacing-03);
+  font-size: var(--typography-label-large-size);
+  line-height: var(--typography-label-large-line-height);
+}
+
+/* ── Variant: assist ─────────────────────────────────────────── */
+
+.op-chip--assist {
+  background-color: transparent;
+  color: var(--color-text-default);
+  box-shadow: inset 0 0 0 1px var(--color-border-default);
+}
+
+.op-chip--assist:hover:not(.op-chip--disabled) {
+  background-color: var(--color-bg-subtle);
+  box-shadow: inset 0 0 0 1px var(--color-border-hover);
+}
+
+.op-chip--assist.op-chip--disabled {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--color-interactive-disabled);
+}
+
+/* ── Variant: filter ─────────────────────────────────────────── */
+
+.op-chip--filter {
+  background-color: transparent;
+  color: var(--color-text-default);
+  box-shadow: inset 0 0 0 1px var(--color-border-default);
+}
+
+.op-chip--filter:hover:not(.op-chip--disabled):not(.op-chip--selected) {
+  background-color: var(--color-bg-subtle);
+  box-shadow: inset 0 0 0 1px var(--color-border-hover);
+}
+
+.op-chip--filter.op-chip--selected {
+  background-color: var(--color-brand-subtle);
+  color: var(--color-brand-primary);
+  box-shadow: none;
+}
+
+.op-chip--filter.op-chip--selected:hover:not(.op-chip--disabled) {
+  background-color: color-mix(in oklch, var(--color-brand-primary) 12%, var(--color-brand-subtle));
+}
+
+.op-chip--filter.op-chip--disabled {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--color-interactive-disabled);
+}
+
+.op-chip--filter.op-chip--selected.op-chip--disabled {
+  background-color: var(--color-bg-subtle);
+  color: var(--color-text-disabled);
+  box-shadow: none;
+}
+
+/* ── Variant: input ──────────────────────────────────────────── */
+
+.op-chip--input {
+  background-color: var(--color-bg-subtle);
+  color: var(--color-text-default);
+  box-shadow: none;
+}
+
+.op-chip--input:hover:not(.op-chip--disabled) {
+  background-color: var(--color-border-default);
+}
+
+.op-chip--input.op-chip--disabled {
+  background-color: var(--color-bg-subtle);
+  color: var(--color-text-disabled);
+}
+
+/* ── Variant: suggestion ─────────────────────────────────────── */
+
+.op-chip--suggestion {
+  background-color: transparent;
+  color: var(--color-text-default);
+  box-shadow: inset 0 0 0 1px var(--color-border-default);
+}
+
+.op-chip--suggestion:hover:not(.op-chip--disabled) {
+  background-color: var(--color-bg-subtle);
+  box-shadow: inset 0 0 0 1px var(--color-border-hover);
+}
+
+.op-chip--suggestion.op-chip--disabled {
+  background-color: transparent;
+  color: var(--color-text-disabled);
+  box-shadow: inset 0 0 0 1px var(--color-interactive-disabled);
+}
+
+/* ── Delete button (input chip trailing X) ───────────────────── */
+
+.op-chip__delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  margin-right: calc(var(--spacing-01) * -1);
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  width: var(--spacing-04);
+  height: var(--spacing-04);
+  border-radius: var(--shape-full);
+  transition: background-color var(--duration-short) var(--motion-standard);
+}
+
+.op-chip__delete:hover:not(:disabled) {
+  background-color: color-mix(in oklch, var(--color-text-default) 10%, transparent);
+}
+
+.op-chip__delete:focus {
+  outline: none;
+}
+
+.op-chip__delete:focus-visible {
+  outline: 2px solid var(--color-border-brand);
+  outline-offset: 2px;
+}
+
+.op-chip__delete:disabled {
+  cursor: not-allowed;
+}
+
+/* ── Motion 감축 대응 ────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  .op-chip,
+  .op-chip__delete {
+    transition: none;
+  }
+}

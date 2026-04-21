@@ -1,0 +1,191 @@
+.page {
+  min-height: 100vh;
+  background: var(--color-bg-default);
+  color: var(--color-text-default);
+  font-family: var(--font-family);
+}
+
+/* ── Header ── */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-03);
+  padding: var(--spacing-04) var(--spacing-06);
+  background: var(--color-bg-default);
+  border-bottom: 1px solid var(--color-border-default);
+  box-shadow: var(--shadow-01);
+}
+
+.title {
+  color: var(--color-text-default);
+}
+
+/* ── Main ── */
+.main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--spacing-08) var(--spacing-06);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-10);
+}
+
+/* ── Section ── */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-05);
+}
+
+.sectionTitle {
+  color: var(--color-text-default);
+  padding-bottom: var(--spacing-03);
+  border-bottom: 2px solid var(--color-brand-primary);
+}
+
+.sectionBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+}
+
+/* ── Color Cards ── */
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-03);
+}
+
+.colorCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--spacing-01);
+  padding: var(--spacing-04) var(--spacing-03);
+  border-radius: var(--shape-md);
+  min-height: 5rem;
+}
+
+.colorCardLabel {
+  font-weight: var(--font-weight-semibold);
+}
+
+.colorCardValue {
+  font-family: var(--font-family-mono);
+}
+
+/* ── Text stack ── */
+.textStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-02);
+  padding: var(--spacing-04);
+  background: var(--color-bg-subtle);
+  border-radius: var(--shape-md);
+  border: 1px solid var(--color-border-default);
+}
+
+/* ── Border row ── */
+.borderRow {
+  display: flex;
+  gap: var(--spacing-03);
+}
+
+.borderSample {
+  flex: 1;
+  padding: var(--spacing-03) var(--spacing-04);
+  border: 2px solid;
+  border-radius: var(--shape-md);
+  font-family: var(--font-family-mono);
+  font-size: var(--typography-label-small-size);
+  color: var(--color-text-subtle);
+  text-align: center;
+}
+
+/* ── Shadow Cards ── */
+.grid4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-05);
+}
+
+.shadowCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-02);
+  padding: var(--spacing-06) var(--spacing-04);
+  background: var(--color-bg-default);
+  border-radius: var(--shape-lg);
+  border: 1px solid var(--color-border-default);
+  text-align: center;
+  color: var(--color-text-default);
+  transition: box-shadow var(--duration-medium) var(--motion-standard);
+}
+
+.shadowValue {
+  color: var(--color-text-subtle);
+  font-family: var(--font-family-mono);
+}
+
+/* ── Typography Table ── */
+.typoTable {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.typoRow {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: baseline;
+  gap: var(--spacing-04);
+  padding: var(--spacing-03) var(--spacing-03);
+  border-bottom: 1px solid var(--color-border-default);
+  transition: background var(--duration-short) var(--motion-standard);
+}
+
+.typoRow:hover {
+  background: var(--color-bg-subtle);
+}
+
+.typoMeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-01);
+}
+
+.typoClass {
+  font-family: var(--font-family-mono);
+  color: var(--color-brand-primary);
+}
+
+.typoSize {
+  color: var(--color-text-subtle);
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .grid3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .typoRow {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
