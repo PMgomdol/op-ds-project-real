@@ -44,8 +44,9 @@
   border: 1px solid var(--color-border-default);
   border-radius: var(--shape-full);
   transition:
-    background-color var(--duration-short) var(--motion-standard),
-    border-color var(--duration-short) var(--motion-standard);
+    background-color var(--duration-short) var(--motion-openpath),
+    border-color var(--duration-short) var(--motion-openpath),
+    box-shadow var(--duration-short) var(--motion-standard);
 }
 
 /* ── Thumb (핸들) ────────────────────────────────────────────── */
@@ -58,8 +59,8 @@
   border-radius: var(--shape-full);
   transform: translate(0, -50%);
   transition:
-    transform var(--duration-short) var(--motion-standard),
-    background-color var(--duration-short) var(--motion-standard);
+    transform var(--duration-short) var(--motion-openpath),
+    background-color var(--duration-short) var(--motion-openpath);
 }
 
 /* ── Checked state ───────────────────────────────────────────── */
@@ -89,6 +90,8 @@
 .op-sw__input:focus-visible + .op-sw__track {
   outline: 2px solid var(--color-border-brand);
   outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-brand-alpha-10);
+  border-color: transparent;
 }
 
 /* ── Disabled ────────────────────────────────────────────────── */
@@ -135,9 +138,12 @@
 /* ── Size ────────────────────────────────────────────────────── */
 
 /*
- * sm: track 32×16, thumb 12 (offset 2), translateX 16
- * md: track 40×20, thumb 16 (offset 2), translateX 20
- * lg: track 48×24, thumb 20 (offset 2), translateX 24
+ * 좌우 inset = margin-left(4px) 대칭.
+ * translateX = track.width - thumb.width - (margin × 2)
+ *
+ * sm: track 32×16, thumb 12, inset 4, translateX = 32-12-8 = 12 (spacing-03)
+ * md: track 40×20, thumb 16, inset 4, translateX = 40-16-8 = 16 (spacing-04)
+ * lg: track 48×24, thumb 20, inset 4, translateX = 48-20-8 = 20 (spacing-05)
  */
 
 .op-sw--sm .op-sw__track {
@@ -152,7 +158,7 @@
 }
 
 .op-sw--sm .op-sw__input:checked + .op-sw__track > .op-sw__thumb {
-  transform: translate(var(--spacing-04), -50%);
+  transform: translate(var(--spacing-03), -50%);
 }
 
 .op-sw--md .op-sw__track {
@@ -167,7 +173,7 @@
 }
 
 .op-sw--md .op-sw__input:checked + .op-sw__track > .op-sw__thumb {
-  transform: translate(var(--spacing-05), -50%);
+  transform: translate(var(--spacing-04), -50%);
 }
 
 .op-sw--lg .op-sw__track {
@@ -182,7 +188,7 @@
 }
 
 .op-sw--lg .op-sw__input:checked + .op-sw__track > .op-sw__thumb {
-  transform: translate(var(--spacing-06), -50%);
+  transform: translate(var(--spacing-05), -50%);
 }
 
 @media (prefers-reduced-motion: reduce) {

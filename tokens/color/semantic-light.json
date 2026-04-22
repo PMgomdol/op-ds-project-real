@@ -1,8 +1,9 @@
 {
   "color": {
     "brand": {
-      "primary": { "$value": "{color.palette.primary.M300}", "$type": "color" },
-      "subtle":  { "$value": "{color.palette.primary.M50}",  "$type": "color" }
+      "primary":  { "$value": "{color.palette.primary.M300}",          "$type": "color" },
+      "subtle":   { "$value": "{color.palette.primary.M50}",           "$type": "color" },
+      "alpha-10": { "$value": "{color.palette.primary.M300-alpha-10}", "$type": "color" }
     },
     "text": {
       "default":  { "$value": "{color.palette.neutral.N600}",  "$type": "color" },

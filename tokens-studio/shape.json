@@ -1,23 +1,23 @@
 {
   "shape": {
     "xs": {
-      "value": "4px",
-      "type": "borderRadius"
-    },
-    "sm": {
       "value": "8px",
       "type": "borderRadius"
     },
-    "md": {
+    "sm": {
       "value": "12px",
       "type": "borderRadius"
     },
-    "lg": {
+    "md": {
       "value": "16px",
       "type": "borderRadius"
     },
+    "lg": {
+      "value": "24px",
+      "type": "borderRadius"
+    },
     "xl": {
-      "value": "28px",
+      "value": "32px",
       "type": "borderRadius"
     },
     "full": {

@@ -14,6 +14,7 @@
   --color-border-default: #60707a;
   --color-border-hover: #b0b8bc;
   --color-brand-subtle: rgba(40, 215, 210, 0.18);
+  --color-brand-alpha-10: rgba(40, 215, 210, 0.1);
   --color-interactive-hover: #6ddedd;
   --color-interactive-pressed: #a8ebea;
   --color-interactive-disabled: #60707a;

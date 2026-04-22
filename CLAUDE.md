@@ -25,6 +25,47 @@ CSS Custom Properties + CSS Modules 기반. Tailwind 없음.
 2. Scalability — 브랜드·모드·플랫폼이 바뀌어도 시스템은 유지된다
 3. Autonomy — 이 DS를 가진 디자이너는 혼자서도 일관된 제품을 만들 수 있다
 
+## OPENPATH 정체성 (Design DNA)
+
+이 DS의 "감각"은 토큰 레이어에 박혀 있어야 한다. 컴포넌트는 DNA를 참조할 뿐, DNA를 정의하지 않는다.
+
+### 1) Shape — Soft Identity (M3보다 한 단계 더 부드럽게)
+| Token | M3 기준 | OPENPATH | 쓰임 |
+|-------|---------|----------|------|
+| `--shape-xs`   | 4px  | **8px**  | Chip, Badge, 작은 input 보조 |
+| `--shape-sm`   | 8px  | **12px** | Button, TextField, Checkbox |
+| `--shape-md`   | 12px | **16px** | Card (기본), Modal 내부 |
+| `--shape-lg`   | 16px | **24px** | Card (강조), Sheet, Dialog |
+| `--shape-xl`   | 28px | **32px** | Hero Section, Banner |
+| `--shape-full` | 9999 | 9999     | Switch, Avatar, Pill |
+
+원칙: **모든 radius는 M3 대비 +4~8px 더 둥글다**. 각진 UI는 OPENPATH가 아니다.
+
+### 2) Motion — Smooth Signature
+- `--motion-standard`:  `cubic-bezier(0.2, 0, 0, 1)` — M3 표준 (호환용, 기본)
+- `--motion-openpath`:  `cubic-bezier(0.65, 0, 0.35, 1)` — **OPENPATH 시그니처** (대부분의 상호작용)
+- `--motion-emphasized`:`cubic-bezier(0.3, 0, 0.8, 0.15)` — 주의 집중 (성공/에러 피드백)
+- `--motion-linear`:    `linear` — 스피너 등 무한 루프
+
+원칙: 일반 hover/press/state 전환은 `--motion-openpath` 를 기본으로, 색상/테마 전환은 `--motion-standard`, 강조 피드백만 `--motion-emphasized`.
+
+### 3) Density — Comfortable (향후 `compact` 모드 도입)
+- 기본 density = Comfortable (현재 컴포넌트 모든 크기 이 기준)
+- Compact 모드는 Day 2 이후 도입 예정 (터치 영역 48dp 유지하며 시각적 밀도만 낮춤)
+
+### 4) Focus Ring — Brand Halo
+- `2px solid var(--color-border-brand)` + `offset 2px` — 공통
+- Day 2 이후 `box-shadow: 0 0 0 4px var(--color-brand-alpha-10)` 추가하여 **Brand Halo Glow** 완성 (현재는 Step 1에서 토큰만 선제 추가)
+
+### 5) Typography — Pretendard Variable
+- 본문/UI 전용 Pretendard Variable (한/영 모두 자연스러운 시스템 폰트 대체)
+- 숫자만 필요할 땐 `font-variant-numeric: tabular-nums`
+
+### 6) Brand Expression
+- Openpath = **Trust & Flow** (민트, 차분한 신뢰)
+- Duotone = **Energy & Care** (코랄, 따뜻한 에너지)
+- 두 브랜드는 같은 DNA를 공유하지만, `--color-brand-*` 와 `--color-brand-alpha-10` 만 달라진다
+
 ## 핵심 코딩 규칙 (모든 작업에 적용)
 1. 색상·크기 하드코딩 절대 금지 → var(--color-xxx), var(--spacing-xxx) 사용
 2. 역할 기반 네이밍 → color/text/default (O) / #29363D (X) / color/N600 (X)

@@ -18,7 +18,8 @@
       "hover":   { "$value": "{color.palette.neutral.N200}",   "$type": "color" }
     },
     "brand": {
-      "subtle":  { "$value": "rgba(40,215,210,0.18)",           "$type": "color" }
+      "subtle":   { "$value": "rgba(40,215,210,0.18)",                 "$type": "color" },
+      "alpha-10": { "$value": "{color.palette.primary.M300-alpha-10}", "$type": "color" }
     },
     "interactive": {
       "hover":    { "$value": "{color.palette.primary.M200}",  "$type": "color" },

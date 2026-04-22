@@ -17,7 +17,9 @@
         "D300": { "$value": "#FE6565", "$type": "color" },
         "D400": { "$value": "#E54D4D", "$type": "color" },
         "D500": { "$value": "#C93838", "$type": "color" },
-        "D600": { "$value": "#A02828", "$type": "color" }
+        "D600": { "$value": "#A02828", "$type": "color" },
+        "M300-alpha-10": { "$value": "rgba(40, 215, 210, 0.1)",  "$type": "color" },
+        "D300-alpha-10": { "$value": "rgba(254, 101, 101, 0.1)", "$type": "color" }
       },
       "neutral": {
         "N20":  { "$value": "#F4F5F5", "$type": "color" },

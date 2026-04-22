@@ -82,6 +82,8 @@
 .op-radio__input:focus-visible + .op-radio__circle {
   outline: 2px solid var(--color-border-brand);
   outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-brand-alpha-10);
+  border-color: transparent;
 }
 
 /* ── Disabled (opacity 금지) ──────────────────────────────────── */

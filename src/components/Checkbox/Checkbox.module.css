@@ -41,8 +41,9 @@
   background-color: transparent;
   color: var(--color-text-on-brand);
   transition:
-    border-color var(--duration-short) var(--motion-standard),
-    background-color var(--duration-short) var(--motion-standard);
+    border-color var(--duration-short) var(--motion-openpath),
+    background-color var(--duration-short) var(--motion-openpath),
+    box-shadow var(--duration-short) var(--motion-standard);
 }
 
 .op-cb__check {
@@ -56,7 +57,7 @@
   stroke-linejoin: round;
   fill: none;
   opacity: 0;
-  transition: opacity var(--duration-short) var(--motion-standard);
+  transition: opacity var(--duration-short) var(--motion-openpath);
 }
 
 /* ── Checked / Indeterminate ─────────────────────────────────── */
@@ -94,6 +95,8 @@
 .op-cb__input:focus-visible + .op-cb__box {
   outline: 2px solid var(--color-border-brand);
   outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-brand-alpha-10);
+  border-color: transparent;
 }
 
 /* ── Disabled ────────────────────────────────────────────────── */

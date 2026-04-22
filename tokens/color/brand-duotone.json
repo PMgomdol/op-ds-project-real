@@ -2,8 +2,9 @@
   "$description": "Duotone 브랜드 오버라이드 — Primary 계열만 교체",
   "color": {
     "brand": {
-      "primary": { "$value": "{color.palette.primary.D300}", "$type": "color" },
-      "subtle":  { "$value": "{color.palette.primary.D50}",  "$type": "color" }
+      "primary":  { "$value": "{color.palette.primary.D300}",          "$type": "color" },
+      "subtle":   { "$value": "{color.palette.primary.D50}",           "$type": "color" },
+      "alpha-10": { "$value": "{color.palette.primary.D300-alpha-10}", "$type": "color" }
     },
     "interactive": {
       "primary": { "$value": "{color.palette.primary.D300}", "$type": "color" },

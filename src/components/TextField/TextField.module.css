@@ -140,7 +140,9 @@
 }
 
 .op-tf--outlined .op-tf__field:focus-within {
-  box-shadow: inset 0 0 0 2px var(--color-border-brand);
+  box-shadow:
+    inset 0 0 0 2px var(--color-border-brand),
+    0 0 0 4px var(--color-brand-alpha-10);
 }
 
 .op-tf--outlined.op-tf--error .op-tf__field,
@@ -149,7 +151,9 @@
 }
 
 .op-tf--outlined.op-tf--error .op-tf__field:focus-within {
-  box-shadow: inset 0 0 0 2px var(--color-status-error);
+  box-shadow:
+    inset 0 0 0 2px var(--color-status-error),
+    0 0 0 4px var(--color-brand-alpha-10);
 }
 
 .op-tf--outlined.op-tf--disabled .op-tf__field,
@@ -170,7 +174,9 @@
 }
 
 .op-tf--filled .op-tf__field:focus-within {
-  box-shadow: inset 0 -2px 0 0 var(--color-border-brand);
+  box-shadow:
+    inset 0 -2px 0 0 var(--color-border-brand),
+    0 0 0 4px var(--color-brand-alpha-10);
 }
 
 .op-tf--filled.op-tf--error .op-tf__field,

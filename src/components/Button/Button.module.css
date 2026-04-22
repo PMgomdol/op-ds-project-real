@@ -33,6 +33,7 @@
 .op-btn:focus-visible {
   outline: 2px solid var(--color-border-brand);
   outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-brand-alpha-10);
 }
 
 .op-btn__label {
@@ -161,7 +162,7 @@
 }
 
 .op-btn--outlined:focus-visible {
-  border-color: var(--color-border-brand);
+  border-color: transparent;
 }
 
 /* ── Variant: text ───────────────────────────────────────────── */
@@ -186,6 +187,12 @@
 .op-btn--elevated:hover:not(.op-btn--disabled):not(.op-btn--loading) {
   background-color: var(--color-bg-subtle);
   box-shadow: var(--shadow-02);
+}
+
+.op-btn--elevated:focus-visible {
+  box-shadow:
+    var(--shadow-01),
+    0 0 0 4px var(--color-brand-alpha-10);
 }
 
 /* ── Disabled (opacity 금지 — 전용 토큰만) ────────────────────── */

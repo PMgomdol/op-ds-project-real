@@ -8,6 +8,10 @@
       "subtle": {
         "value": "{palette.primary.M50}",
         "type": "color"
+      },
+      "alpha-10": {
+        "value": "{palette.primary.M300-alpha-10}",
+        "type": "color"
       }
     },
     "text": {

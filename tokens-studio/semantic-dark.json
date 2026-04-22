@@ -1,7 +1,8 @@
 {
   "color": {
     "brand": {
-      "subtle":   { "value": "rgba(40,215,210,0.18)", "type": "color" }
+      "subtle":   { "value": "rgba(40,215,210,0.18)",        "type": "color" },
+      "alpha-10": { "value": "{palette.primary.M300-alpha-10}", "type": "color" }
     },
     "text": {
       "default":  { "value": "{palette.system.white}", "type": "color" },

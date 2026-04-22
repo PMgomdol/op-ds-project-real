@@ -32,6 +32,10 @@
       "M600": {
         "value": "#156565",
         "type": "color"
+      },
+      "M300-alpha-10": {
+        "value": "rgba(40, 215, 210, 0.1)",
+        "type": "color"
       }
     },
     "duotone": {
@@ -65,6 +69,10 @@
       },
       "D600": {
         "value": "#A02828",
+        "type": "color"
+      },
+      "D300-alpha-10": {
+        "value": "rgba(254, 101, 101, 0.1)",
         "type": "color"
       }
     },

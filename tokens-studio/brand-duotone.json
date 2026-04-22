@@ -1,8 +1,9 @@
 {
   "color": {
     "brand": {
-      "primary":  { "value": "{palette.duotone.D300}", "type": "color" },
-      "subtle":   { "value": "{palette.duotone.D50}",  "type": "color" }
+      "primary":  { "value": "{palette.duotone.D300}",          "type": "color" },
+      "subtle":   { "value": "{palette.duotone.D50}",           "type": "color" },
+      "alpha-10": { "value": "{palette.duotone.D300-alpha-10}", "type": "color" }
     },
     "interactive": {
       "primary":  { "value": "{palette.duotone.D300}", "type": "color" },
